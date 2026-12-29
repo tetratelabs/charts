@@ -718,6 +718,20 @@ entries:
     - https://archives.tetrate.io/base-1.30.3+tetrate3/base-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
   - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:22:46.797588651Z"
+    description: Helm chart for deploying Istio cluster resources and CRDs
+    digest: 66f46eaf9941b73d20d95e910228b3c1af51f719accdd77b3051f34939dd4768
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    name: base
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/base-1.30.3+tetrate4/base-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
+  - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
@@ -6808,10 +6822,10 @@ entries:
     - https://archives.tetrate.io/base-1.16.6+tetrate0/base-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:22:46.797588651Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:36:53.133676338Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 66f46eaf9941b73d20d95e910228b3c1af51f719accdd77b3051f34939dd4768
+    digest: ebbaf2ede146e03a5d188a175f28933b96bf86b62fe49b0c01b7c52e527015b5
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -6819,8 +6833,8 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/base-1.30.3+tetrate4/base-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/base-1.30.10+tetrate1/base-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   central:
   - apiVersion: v2
     appVersion: 1.1.0
@@ -7563,6 +7577,21 @@ entries:
     urls:
     - https://archives.tetrate.io/cni-1.30.3+tetrate3/cni-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:22:47.331582815Z"
+    description: Helm chart for istio-cni components
+    digest: 26899a048a07efc690bf13052c4fcc3ae7434a9bf8d77e015922eb67e572b640
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio-cni
+    - istio
+    name: cni
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/cni-1.30.3+tetrate4/cni-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -14089,10 +14118,10 @@ entries:
     - https://archives.tetrate.io/cni-1.16.6+tetrate0/cni-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:22:47.331582815Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:36:53.577672403Z"
     description: Helm chart for istio-cni components
-    digest: 26899a048a07efc690bf13052c4fcc3ae7434a9bf8d77e015922eb67e572b640
+    digest: 75fa67346bda0c3a5049b951b4a522f2455b1345789007a1df9f2dbd37b40707
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio-cni
@@ -14101,8 +14130,8 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/cni-1.30.3+tetrate4/cni-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/cni-1.30.10+tetrate1/cni-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   gateway:
   - apiVersion: v2
     appVersion: 1.32.2-tetrate0
@@ -14808,6 +14837,22 @@ entries:
     urls:
     - https://archives.tetrate.io/gateway-1.30.3+tetrate3/gateway-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:22:47.153584761Z"
+    description: Helm chart for deploying Istio gateways
+    digest: d0f838c0f05caa9e68398b7bbbaa12162aebe3a7a703b73d0ecce1addef89ec8
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - gateways
+    name: gateway
+    sources:
+    - https://github.com/istio/istio
+    type: application
+    urls:
+    - https://archives.tetrate.io/gateway-1.30.3+tetrate4/gateway-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -21769,10 +21814,10 @@ entries:
     - https://archives.tetrate.io/gateway-1.16.6+tetrate0/gateway-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:22:47.153584761Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:36:53.428673723Z"
     description: Helm chart for deploying Istio gateways
-    digest: d0f838c0f05caa9e68398b7bbbaa12162aebe3a7a703b73d0ecce1addef89ec8
+    digest: 74716520be5c3a7d06c905af4abc1a6d81d9abf23a186a376e95fb3c4d244db0
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -21782,8 +21827,8 @@ entries:
     - https://github.com/istio/istio
     type: application
     urls:
-    - https://archives.tetrate.io/gateway-1.30.3+tetrate4/gateway-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/gateway-1.30.10+tetrate1/gateway-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   istio-default:
   - apiVersion: v2
     appVersion: 1.32.2-tetrate0
@@ -22401,6 +22446,20 @@ entries:
     urls:
     - https://archives.tetrate.io/istio-default-1.30.3+tetrate3/istio-default-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:22:46.977586684Z"
+    description: Helm chart for istio default revision components.
+    digest: 97c7add473b1c376f6ed663cc826be6cb4fe6bc0454e701a3293ee1bd1b76db3
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    name: istio-default
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/istio-default-1.30.3+tetrate4/istio-default-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -28492,10 +28551,10 @@ entries:
     - https://archives.tetrate.io/istio-default-1.16.6+tetrate0/istio-default-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:22:46.977586684Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:36:53.284675Z"
     description: Helm chart for istio default revision components.
-    digest: 97c7add473b1c376f6ed663cc826be6cb4fe6bc0454e701a3293ee1bd1b76db3
+    digest: acc8a092fab2f8de334e3c1a5e516c915d77af85a642c504b01a1db257fcf632
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -28503,8 +28562,8 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/istio-default-1.30.3+tetrate4/istio-default-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/istio-default-1.30.10+tetrate1/istio-default-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   istio-egress:
   - apiVersion: v2
     appVersion: 1.32.2-tetrate0
@@ -29210,6 +29269,22 @@ entries:
     urls:
     - https://archives.tetrate.io/istio-egress-1.30.3+tetrate3/istio-egress-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:28:01.578993697Z"
+    description: Helm chart for deploying Istio gateways
+    digest: 234511a404734660497e227d25c4b8bf13834f1f814ae6ff9803101c0759f549
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - egressgateway
+    - gateways
+    name: istio-egress
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/istio-egress-1.30.3+tetrate4/istio-egress-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -36171,10 +36246,10 @@ entries:
     - https://archives.tetrate.io/istio-egress-1.16.6+tetrate0/istio-egress-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:28:01.578993697Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:41:37.558815805Z"
     description: Helm chart for deploying Istio gateways
-    digest: 234511a404734660497e227d25c4b8bf13834f1f814ae6ff9803101c0759f549
+    digest: 77b76c4221c7bd7ccfbe7126fad715b841acb9b24fe36dc8ac7ebaf2ce0bbaef
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -36184,8 +36259,8 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/istio-egress-1.30.3+tetrate4/istio-egress-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/istio-egress-1.30.10+tetrate1/istio-egress-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   istio-ingress:
   - apiVersion: v2
     appVersion: 1.32.2-tetrate0
@@ -36891,6 +36966,22 @@ entries:
     urls:
     - https://archives.tetrate.io/istio-ingress-1.30.3+tetrate3/istio-ingress-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:28:01.759991848Z"
+    description: Helm chart for deploying Istio gateways
+    digest: 8e9e6df414c24760a6e6aba997aa94276a5ba3ae0c4ea122b7f5877564069e60
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - ingressgateway
+    - gateways
+    name: istio-ingress
+    sources:
+    - http://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/istio-ingress-1.30.3+tetrate4/istio-ingress-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -43852,10 +43943,10 @@ entries:
     - https://archives.tetrate.io/istio-ingress-1.16.6+tetrate0/istio-ingress-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:28:01.759991848Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:41:37.703814945Z"
     description: Helm chart for deploying Istio gateways
-    digest: 8e9e6df414c24760a6e6aba997aa94276a5ba3ae0c4ea122b7f5877564069e60
+    digest: 7722b42a20b3f0f1978a303a76ddfa068084742b0fd62fad9993dc4d68aec351
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -43865,8 +43956,8 @@ entries:
     sources:
     - http://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/istio-ingress-1.30.3+tetrate4/istio-ingress-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/istio-ingress-1.30.10+tetrate1/istio-ingress-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   istio-monitoring-demo:
   - annotations:
       tetrate.io/demo: "true"
@@ -48602,6 +48693,22 @@ entries:
     urls:
     - https://archives.tetrate.io/istiod-1.30.3+tetrate3/istiod-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:28:01.947989927Z"
+    description: Helm chart for istio control plane
+    digest: f1e2eda631764823a31a623cd8004262fa8eb2c24ac20742ef394635c2a82a7c
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio
+    - istiod
+    - istio-discovery
+    name: istiod
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/istiod-1.30.3+tetrate4/istiod-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -55563,10 +55670,10 @@ entries:
     - https://archives.tetrate.io/istiod-1.16.6+tetrate0/istiod-1.16.6+tetrate0.tgz
     version: 1.16.6+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:28:01.947989927Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:41:37.852814061Z"
     description: Helm chart for istio control plane
-    digest: f1e2eda631764823a31a623cd8004262fa8eb2c24ac20742ef394635c2a82a7c
+    digest: 9b2448f6f254bee50c233d0582dcfd948b3fce78b3e2503236e7ae38abca5600
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio
@@ -55576,8 +55683,8 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/istiod-1.30.3+tetrate4/istiod-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/istiod-1.30.10+tetrate1/istiod-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
   istiod-remote:
   - apiVersion: v2
     appVersion: 1.23.6-tetrate9
@@ -60156,6 +60263,21 @@ entries:
     urls:
     - https://archives.tetrate.io/ztunnel-1.30.3+tetrate3/ztunnel-1.30.3+tetrate3.tgz
     version: 1.30.3+tetrate3
+  - apiVersion: v2
+    appVersion: 1.30.3-tetrate4
+    created: "2026-12-24T14:22:47.511580848Z"
+    description: Helm chart for istio ztunnel components
+    digest: 07c976a7a336b5383e6dd6a2cbb08133f61fd55bb4291877d97f162166ca4aac
+    icon: https://istio.io/latest/favicons/android-192x192.png
+    keywords:
+    - istio-ztunnel
+    - istio
+    name: ztunnel
+    sources:
+    - https://github.com/istio/istio
+    urls:
+    - https://archives.tetrate.io/ztunnel-1.30.3+tetrate4/ztunnel-1.30.3+tetrate4.tgz
+    version: 1.30.3+tetrate4
   - apiVersion: v2
     appVersion: 1.30.2-tetrate0
     created: "2026-06-24T16:49:46Z"
@@ -66487,10 +66609,10 @@ entries:
     - https://archives.tetrate.io/ztunnel-1.18.2+tetrate0/ztunnel-1.18.2+tetrate0.tgz
     version: 1.18.2+tetrate0
   - apiVersion: v2
-    appVersion: 1.30.3-tetrate4
-    created: "2026-12-24T14:22:47.511580848Z"
+    appVersion: 1.30.10-tetrate1
+    created: "2026-12-28T23:36:53.727671073Z"
     description: Helm chart for istio ztunnel components
-    digest: 07c976a7a336b5383e6dd6a2cbb08133f61fd55bb4291877d97f162166ca4aac
+    digest: ec6b62c6d9abb78942cdd9f32c2e2ad2fd69ff95c93b7f398e6b2569c3eb3b5b
     icon: https://istio.io/latest/favicons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -66499,6 +66621,6 @@ entries:
     sources:
     - https://github.com/istio/istio
     urls:
-    - https://archives.tetrate.io/ztunnel-1.30.3+tetrate4/ztunnel-1.30.3+tetrate4.tgz
-    version: 1.30.3+tetrate4
+    - https://archives.tetrate.io/ztunnel-1.30.10+tetrate1/ztunnel-1.30.10+tetrate1.tgz
+    version: 1.30.10+tetrate1
 generated: "2023-11-14T06:02:39.820435757Z"
